@@ -1,12 +1,12 @@
 /* Studio Yuch PWA protocol 4: network-first navigation, scoped cache, exact build handshake. */
 const YUCH_SW_PROTOCOL=4;
-const VERSION="lite-1.0.0";
+const VERSION="memory-1.1.0";
 const PREFIX='yuch:'+self.registration.scope+':';
 const CACHE=PREFIX+VERSION;
 const DOC=new URL('index.html',self.registration.scope).href;
 const ROOT=new URL('./',self.registration.scope).href;
-const REQUIRED=["./index.html","./art/memento.png","./art/pair-1.webp","./art/pair-2.webp","./art/pair-3.webp","./art/pair-4.webp","./art/pair-5.webp","./art/pair-6.webp","./art/pair-7.webp","./art/pair-8.webp","./club-online.css","./club-online.js","./club-shared.js","./firebase-config.js","./music/happy-new-year.mp3","./yuch-network.js"];
-const OPTIONAL=["./yuch-icons/lite-1.0.0/icon-192.png","./icon-192.png","./yuch-icons/lite-1.0.0/icon-512.png","./icon-512.png","./yuch-icons/lite-1.0.0/apple-touch-icon.png","./apple-touch-icon.png","./yuch-icons/lite-1.0.0/favicon-32.png","./favicon-32.png","./yuch-icons/lite-1.0.0/favicon-16.png","./favicon-16.png","./yuch-icons/lite-1.0.0/favicon.ico","./favicon.ico","./yuch-icons/lite-1.0.0/icon-maskable.png","./icon-maskable.png","./manifest.webmanifest"];
+const REQUIRED=["./index.html","./art/memory.png","./art/pair-1.webp","./art/pair-2.webp","./art/pair-3.webp","./art/pair-4.webp","./art/pair-5.webp","./art/pair-6.webp","./art/pair-7.webp","./art/pair-8.webp","./club-online.css","./club-online.js","./club-shared.js","./firebase-config.js","./music/happy-new-year.mp3","./yuch-network.js"];
+const OPTIONAL=["./yuch-icons/memory-1.1.0/icon-192.png","./icon-192.png","./yuch-icons/memory-1.1.0/icon-512.png","./icon-512.png","./yuch-icons/memory-1.1.0/apple-touch-icon.png","./apple-touch-icon.png","./yuch-icons/memory-1.1.0/favicon-32.png","./favicon-32.png","./yuch-icons/memory-1.1.0/favicon-16.png","./favicon-16.png","./yuch-icons/memory-1.1.0/favicon.ico","./favicon.ico","./yuch-icons/memory-1.1.0/icon-maskable.png","./icon-maskable.png","./manifest.webmanifest"];
 const absolute=p=>new URL(p,self.registration.scope).href;
 const NAV_TIMEOUT=1500;
 const network=async request=>{
